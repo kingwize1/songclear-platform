@@ -15,8 +15,8 @@ export const RoyaltyLeakageCalculator: React.FC<Props> = ({ onLaunchArtist, onLa
   const missingCount = Math.max(0, 17 - agenciesRegistered);
   const missingRatio = missingCount / 17;
 
-  // Conservative music-industry blended model across DSP mechanicals (MLC), SoundExchange digital radio,
-  // YouTube/Meta UGC Content ID, B2B Retail (Mood Media/Soundtrack/Rockbot), and Church/Worship (CCLI/OneLicense).
+  // Conservative music-industry blended model across DSP streaming mechanicals, digital radio,
+  // UGC video/social fingerprinting, B2B commercial retail venues, and church/worship licensing.
   const annualStreams = monthlyStreams * 12;
   const baselineGrossRoyalty = annualStreams * 0.0042 + tracks * 185;
   const annualUnclaimedLoss = Math.round(baselineGrossRoyalty * (0.28 + missingRatio * 0.42));
@@ -136,9 +136,9 @@ export const RoyaltyLeakageCalculator: React.FC<Props> = ({ onLaunchArtist, onLa
               <ShieldAlert className="h-4 w-4" />
               MISSING REVENUE POOLS DETECTED ({missingCount} AGENCIES)
             </div>
-            Unmatched MLC mechanicals, SoundExchange SRCO &amp; Producer LOD shares, Audible Magic ACR UGC claims,
-            Mood Media / Rockbot B2B commercial venues, and CCLI / One License church plays sit in black-box holds
-            until all 17 portals receive matching USCO + ISRC/ISWC + IPI metadata.
+            Unmatched streaming mechanicals, digital radio SRCO &amp; Producer LOD shares, ACR &amp; UGC video claims,
+            B2B commercial retail venues, and sanctuary/church plays sit in black-box holds until all 17 proprietary
+            member portals receive matching USCO + ISRC/ISWC + IPI metadata.
           </div>
         </div>
 

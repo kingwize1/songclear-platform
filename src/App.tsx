@@ -17,6 +17,7 @@ import {
 } from 'lucide-react';
 import {
   FOUR_AGENCY_TRACKS,
+  MARQUEE_CHANNELS,
   PIPELINE_STAGES,
   PRICING_TIERS,
   RECENT_DETECTIONS,
@@ -201,8 +202,9 @@ export function App() {
                 <strong className="text-white">Song Clear</strong> by Coach G &amp; Co is the enterprise music-rights
                 clearinghouse for artists, producers, songwriters, and independent labels. One{' '}
                 <span className="font-mono text-[#2EE6A6]">10-Block IMT</span> intake registers your music across all{' '}
-                <strong className="text-white">17 global rights agencies</strong>, automates CCLI &amp; compliance
-                reporting, and recovers every dollar trapped in the royalty black box.
+                <strong className="text-white">17 global rights agencies</strong>, automates compliance &amp;
+                sanctuary reporting, and recovers every dollar trapped in the royalty black box. Exact agency portals
+                unlock exclusively inside active memberships.
               </p>
 
               {/* TWO BIG ENTRY POINT BUTTONS (PRIMARY FUNNEL ROUTER) */}
@@ -331,10 +333,10 @@ export function App() {
           </div>
           <div className="relative flex-1 overflow-hidden">
             <div className="animate-marquee items-center gap-10 pl-8 font-mono text-xs tracking-[0.14em] text-slate-400">
-              {[...SEVENTEEN_AGENCIES, ...SEVENTEEN_AGENCIES].map((ag, idx) => (
-                <span key={`${ag.id}-${idx}`} className="flex items-center gap-2.5 whitespace-nowrap">
+              {[...MARQUEE_CHANNELS, ...MARQUEE_CHANNELS].map((channel, idx) => (
+                <span key={`${channel}-${idx}`} className="flex items-center gap-2.5 whitespace-nowrap">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#2EE6A6]/70" />
-                  <span className="font-semibold text-slate-200">{ag.name.toUpperCase()}</span>
+                  <span className="font-semibold text-slate-200">{channel}</span>
                 </span>
               ))}
             </div>
@@ -448,7 +450,7 @@ export function App() {
               className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-[#121620] px-5 py-2.5 font-mono text-xs text-white transition hover:border-[#2EE6A6]/60"
             >
               {showAllAgencies ? <ChevronUp className="h-4 w-4 text-[#2EE6A6]" /> : <ChevronDown className="h-4 w-4 text-[#2EE6A6]" />}
-              {showAllAgencies ? 'Hide All 17 Agency Revenue Sources' : 'Inspect All 17 Agencies & Lost Value Sources'}
+              {showAllAgencies ? 'Hide All 17 Member Royalty Channels' : 'Inspect All 17 Member Royalty Channels (Unlocked In Membership)'}
             </button>
             <button
               type="button"
@@ -576,7 +578,7 @@ export function App() {
                 <Disc3 className="h-3.5 w-3.5 animate-spin text-[#2EE6A6]" style={{ animationDuration: '6s' }} />
                 LIVE GLOBAL RIGHTS INDEX · ILLUSTRATIVE DETECTIONS &amp; CLAIMS
               </span>
-              <span className="text-slate-500">CCLI · ISRC · ISWC · MLC · SOUNDEXCHANGE</span>
+              <span className="text-slate-500">ISRC · ISWC · IPI · SRCO · 17 MEMBER PORTALS</span>
             </div>
             <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
               {RECENT_DETECTIONS.slice(0, 4).map((det) => (
@@ -891,8 +893,8 @@ export function App() {
                   WE TELL YOU WHAT&apos;S AUTOMATED TODAY — AND WHAT&apos;S PARTNERSHIP-DEPENDENT.
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  10-Block IMT intake, 17-agency registration orchestration, CCLI &amp; One License compliance
-                  reporting, and basis-point royalty recovery are fully operational. YouTube Content ID allowlisting is
+                  10-Block IMT intake, 17-agency registration orchestration, sanctuary compliance
+                  reporting, and basis-point royalty recovery are fully operational. Automated UGC video allowlisting is
                   controlled by rights holders, not any third-party API — so we deploy it strictly through direct
                   publisher &amp; sub-label partnerships where enabled.
                 </p>
@@ -1062,7 +1064,7 @@ export function App() {
           <div className="mt-10 border-t border-white/[0.07] pt-6 font-mono text-[10.5px] leading-relaxed text-slate-500">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <span>© 2026 CoachG &amp; Co LLC · VFOX Island Trust Digital Media Group · Song Clear</span>
-              <span>CCLI · One License · HFA · ASCAP · BMI · SESAC · The MLC · SoundExchange · Audible Magic</span>
+              <span>17 Proprietary Global Royalty Portals · Unlocked Exclusively Inside Active Memberships &amp; Sub-Label Licenses</span>
             </div>
             <p className="mt-2 text-slate-600">
               Stream allowlisting is partnership-dependent. Sample detections and illustrative demo metrics do not

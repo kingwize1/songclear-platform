@@ -40,14 +40,14 @@ export const ARTIST_FUNNEL_CONFIG = {
         {
           id: 'producer_beatmaker',
           label: 'Music Producer / Arranger',
-          subtext: 'Need SoundExchange Producer LOD points, master splits, and ACR fingerprinting',
+          subtext: 'Need digital radio Producer LOD points, master splits, and ACR fingerprinting',
           icon: '🎛️',
           value: 'Music Producer / Arranger',
         },
         {
           id: 'songwriter_worship',
           label: 'Songwriter / Gospel & Worship Creator',
-          subtext: 'Need PRO, MLC, CCLI & One License church streaming + projection royalty capture',
+          subtext: 'Need PRO, streaming mechanical, and church streaming + projection royalty capture',
           icon: '🎼',
           value: 'Songwriter / Gospel & Worship Creator',
         },
@@ -70,7 +70,7 @@ export const ARTIST_FUNNEL_CONFIG = {
       autoAdvance: true,
       options: [
         { id: 'single', label: '1–2 Tracks (Upcoming Single)', subtext: 'Launch clean with zero black-box metadata leaks', icon: '💿', value: '1-2 Tracks' },
-        { id: 'ep', label: '3–6 Tracks (EP / Worship Set)', subtext: 'Establish full PRO, MLC, SoundExchange & CCLI coverage', icon: '📀', value: '3-6 Tracks' },
+        { id: 'ep', label: '3–6 Tracks (EP / Worship Set)', subtext: 'Establish full performance, mechanical, digital radio & sanctuary coverage', icon: '📀', value: '3-6 Tracks' },
         { id: 'album', label: '7–20 Tracks (Full Album / Back Catalog)', subtext: 'Recover retroactive unclaimed royalties + new release rollout', icon: '🔥', badge: 'High Recovery', value: '7-20 Tracks' },
         { id: 'vault', label: '21–500+ Tracks (Full Artist Vault)', subtext: 'Enterprise catalog onboarding & basis-point ledger migration', icon: '🏛️', value: '21-500+ Tracks' },
       ],
@@ -86,13 +86,13 @@ export const ARTIST_FUNNEL_CONFIG = {
       options: [
         { id: 'none', label: 'None / Not Sure — I Need Full 17-Agency Setup', subtext: 'Song Clear + VFOX handles every portal end-to-end', icon: '🚨', value: 'None / Need Full Setup' },
         { id: 'usco', label: 'U.S. Copyright Office (Form SR / Form PA)', subtext: 'Library of Congress statutory ownership proof', icon: '⚖️', value: 'USCO Form SR/PA' },
-        { id: 'pros', label: 'PRO + Publisher IPI (ASCAP / BMI / SESAC)', subtext: 'Both writer share AND publisher share registered', icon: '🏛️', value: 'PROs (ASCAP/BMI/SESAC)' },
-        { id: 'mlc', label: 'The MLC (Streaming Mechanicals)', subtext: 'ISRC-to-ISWC linked for Spotify/Apple/Amazon mechanicals', icon: '⚙️', value: 'The MLC' },
-        { id: 'sx', label: 'SoundExchange (SRCO + Artist + Producer LOD)', subtext: 'SiriusXM, Pandora & non-interactive digital radio', icon: '📡', value: 'SoundExchange' },
-        { id: 'acr', label: 'Audible Magic + YouTube Content ID + Meta Rights', subtext: '24-bit WAV reference audio fingerprinting & UGC claims', icon: '🔊', value: 'ACR / YouTube CID / Meta' },
-        { id: 'charts', label: 'Mediabase + Luminate/BDS + Gracenote + Tunefind', subtext: 'Billboard charts, radio spins & TV/film sync discovery', icon: '📊', value: 'Mediabase/Luminate/Gracenote/Tunefind' },
-        { id: 'b2b', label: 'B2B Retail (Mood Media / Soundtrack / Rockbot)', subtext: 'Commercial malls, hotels, gyms & restaurants', icon: '🏬', value: 'B2B Retail Networks' },
-        { id: 'church', label: 'Church & Worship (CCLI + One License)', subtext: '134,100+ North American churches & sacred licensing', icon: '⛪', value: 'CCLI / One License' },
+        { id: 'pros', label: 'Performance Rights Collective (PRO) + Publisher IPI', subtext: 'Both writer share AND publisher share registered', icon: '🏛️', value: 'Performance Rights (PRO)' },
+        { id: 'mech', label: 'Streaming Mechanical Royalty Agency', subtext: 'ISRC-to-ISWC linked for U.S. interactive streaming mechanicals', icon: '⚙️', value: 'Streaming Mechanicals' },
+        { id: 'sx', label: 'Digital Radio Collective (SRCO + Artist + Producer LOD)', subtext: 'Satellite, webcaster & non-interactive digital radio royalties', icon: '📡', value: 'Digital Radio SRCO/LOD' },
+        { id: 'acr', label: 'ACR Audio Fingerprinting + UGC Video & Social Rights', subtext: '24-bit WAV reference audio fingerprinting & UGC monetization', icon: '🔊', value: 'ACR / UGC Video / Social' },
+        { id: 'charts', label: 'Radio Spin, National Charts, Broadcast Metadata & Sync Portals', subtext: 'National chart eligibility, radio spins & TV/film sync discovery', icon: '📊', value: 'Radio/Charts/Sync' },
+        { id: 'b2b', label: 'B2B Commercial Retail & Hospitality Networks', subtext: 'Malls, hotels, gyms & national retail chains', icon: '🏬', value: 'B2B Retail Networks' },
+        { id: 'church', label: 'Church, Sanctuary & Liturgical Licensing Networks', subtext: '134,100+ North American churches & sacred licensing', icon: '⛪', value: 'Church & Worship Licensing' },
       ],
     },
     {
@@ -138,7 +138,7 @@ export const ARTIST_FUNNEL_CONFIG = {
         {
           type: 'list',
           items: [
-            { icon: '1.1', text: 'Target Registration Suite (All 17 Agencies): ASCAP, BMI, SESAC, The MLC, SoundExchange, Audible Magic, YouTube Content ID, Meta Rights Manager, Mediabase, Luminate/BDS, Gracenote, Tunefind, Mood Media (incl. PlayNetwork), Soundtrack Your Brand, Rockbot, CCLI, One License.' },
+            { icon: '1.1', text: 'Target Registration Suite (All 17 Proprietary Member Agencies): 3 Performance Collectives, Streaming & Print Mechanicals, Digital Radio SRCO/LOD, Global ACR Fingerprinting, UGC Video & Social Audio Rights, Terrestrial Radio & National Charts, Broadcast Metadata & Sync Discovery, 3 Commercial B2B Retail Networks, and 2 Church/Liturgical Licensing Portals. Exact directory & portal filings unlock inside active membership.' },
             { icon: '1.2', text: 'Baseline Registration Fee Schedule (Reference): $0–$250 total core setup across PROs/Collectives/ACR; $0 upfront B2B retail, sync, & worship onboarding — orchestrated under your VFOX Island Trust membership.' },
             { icon: '✓', text: 'Selected Plan: {{artist_plan}} · Free Global Distribution Included · 1-Year Optional Buyout (3× Subscription).' },
           ],
@@ -194,7 +194,7 @@ export const ARTIST_FUNNEL_CONFIG = {
           name: 'pro_ipi',
           type: 'text',
           label: '3.1 Songwriter PRO Affiliation & IPI/CAE Number (9–11 Digits)',
-          placeholder: 'e.g., ASCAP / BMI / SESAC + IPI # (or "Need VFOX Setup")',
+          placeholder: 'e.g., Current PRO Name + 9–11 Digit IPI # (or "Need VFOX Setup")',
           required: true,
         },
         {
@@ -212,9 +212,9 @@ export const ARTIST_FUNNEL_CONFIG = {
           placeholder: 'Select mechanical admin status...',
           required: true,
           options: [
-            { value: 'VFOX / SongClear Direct via The MLC & HFA', label: 'Assign to Song Clear / VFOX (The MLC Direct + HFA)' },
-            { value: 'The MLC Direct Registered', label: 'Already Registered Directly with The MLC' },
-            { value: 'Harry Fox Agency (HFA) — NYC', label: 'Harry Fox Agency (HFA) — NYC' },
+            { value: 'Assign to Song Clear / VFOX Direct Mechanical Admin', label: 'Assign to Song Clear / VFOX Direct (Full Member Routing)' },
+            { value: 'Already Registered Directly for Streaming Mechanicals', label: 'Already Registered Directly for Streaming Mechanicals' },
+            { value: 'Existing Third-Party Mechanical / Print Admin', label: 'Existing Third-Party Mechanical / Print Administrator' },
             { value: 'Not Registered Yet — Establish For Me', label: 'Not Registered Yet — Establish All Mechanicals For Me' },
           ],
         },
@@ -305,7 +305,7 @@ export const ARTIST_FUNNEL_CONFIG = {
       id: 'block_6_track',
       type: 'form',
       headline: 'BLOCK 6 OF 10 — TRACK ID & GLOBAL REGISTRY CODES',
-      subtext: 'Weight: 10/10. Global primary keys linking every DSP stream, Mediabase radio spin, Audible Magic ACR match, and MLC mechanical payout.',
+      subtext: 'Weight: 10/10. Global primary keys linking every DSP stream, terrestrial radio spin, ACR fingerprint match, and streaming mechanical payout.',
       submitLabel: 'Save Block 6 → Continue to Blocks 7 & 8',
       fields: [
         {
@@ -327,8 +327,8 @@ export const ARTIST_FUNNEL_CONFIG = {
           name: 'iswc_code',
           type: 'text',
           label: '6.3 ISWC Code (11-Char Composition Code — if assigned)',
-          placeholder: 'e.g., T-123.456.789-0 or "Assign via PRO/MLC Registration"',
-          defaultValue: 'Assign via PRO / MLC Registration',
+          placeholder: 'e.g., T-123.456.789-0 or "Assign via Member Registration"',
+          defaultValue: 'Assign via Song Clear Member Registration',
         },
         {
           name: 'release_date_duration',
@@ -398,7 +398,7 @@ export const ARTIST_FUNNEL_CONFIG = {
       id: 'block_9_10_deliverables',
       type: 'form',
       headline: 'BLOCKS 9 & 10 OF 10 — SPLITS, DELIVERABLES & WORSHIP ADDENDUM',
-      subtext: 'Weight: 9/10 (Reference WAVs & Lyrics), 8/10 (Collaborators/LODs), 4/10 (CCLI / One License Addendum).',
+      subtext: 'Weight: 9/10 (Reference WAVs & Lyrics), 8/10 (Collaborators/LODs), 4/10 (Church / Sanctuary Licensing Addendum).',
       submitLabel: 'Run 17-Agency AI Orchestrator Verification →',
       fields: [
         {
@@ -412,7 +412,7 @@ export const ARTIST_FUNNEL_CONFIG = {
           name: 'special_notes_lod',
           type: 'textarea',
           label: '9.2 Special Notes: Sample Clearances, Work-for-Hire, or Producer LOD Terms',
-          placeholder: 'e.g., 100% original stems, no samples. Producer LOD: 3 points on SoundExchange.',
+          placeholder: 'e.g., 100% original stems, no samples. Producer LOD: 3 points on digital radio.',
         },
         {
           name: 'master_audio_deliverables',
@@ -439,11 +439,11 @@ export const ARTIST_FUNNEL_CONFIG = {
         {
           name: 'worship_addendum',
           type: 'select',
-          label: '10.3 Worship / Church Addendum (For CCLI & One License)',
+          label: '10.3 Worship / Church Addendum (Sanctuary & Liturgical Licensing)',
           required: true,
           options: [
             { value: 'Worship Pack Included (Lead Sheet / Chord Chart / Scripture)', label: '[✓] Worship Pack Ready (Lead Sheet / Chord Chart / Scripture Refs)' },
-            { value: 'Eligible for CCLI — Generate Lead Sheet Assist', label: 'Gospel / Worship Track — Request CCLI & One License Prep' },
+            { value: 'Eligible for Sanctuary Licensing — Request Lead Sheet Assist', label: 'Gospel / Worship Track — Request Church & Liturgical Prep' },
             { value: 'N/A — Secular / Commercial Release Only', label: '[N/A] Secular / Commercial Release Only (Skip Church Addendum)' },
           ],
         },

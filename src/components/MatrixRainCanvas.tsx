@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react';
 
 const GLYPHS = [
-  'ISRC', 'ISWC', 'CCLI', 'IPI', 'SRCO', 'MLC', 'BMI', 'ASCAP', 'SESAC', 'IMT',
-  'VFOX', 'WAV24', '10000', 'BPS', 'LOD', 'ACR', 'UPC', 'USCO', 'SR/PA', '0x7F',
-  '7138219', '98.6%', '17/17', 'PAID', 'SYNC', 'HFA', 'BDS', 'META', 'CID',
+  'ISRC', 'ISWC', 'IPI', 'SRCO', 'IMT', 'VFOX', 'WAV24', '10000', 'BPS', 'LOD',
+  'ACR', 'UPC', 'USCO', 'SR/PA', '0x7F', 'CH-01', 'CH-07', 'CH-17', '98.6%',
+  '17/17', 'PAID', 'SYNC', 'B2B', 'PRO', 'UGC', 'VAULT', 'CLEAR', 'ROYALTY',
 ];
 
 export const MatrixRainCanvas: React.FC = () => {
@@ -53,7 +53,6 @@ export const MatrixRainCanvas: React.FC = () => {
 
       ctx.font = '500 11px "JetBrains Mono", monospace';
       for (let i = 0; i < drops.length; i++) {
-        // Keep left side clear for headline legibility
         const x = i * colWidth + 14;
         const horizontalWeight = x / Math.max(1, canvas.width);
         if (horizontalWeight < 0.42 && i % 2 === 0) {

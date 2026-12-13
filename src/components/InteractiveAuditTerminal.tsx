@@ -28,7 +28,7 @@ export const InteractiveAuditTerminal: React.FC<Props> = ({ onLaunchArtist, onLa
       lines: [
         { text: '> initializing SongClear IMT Pre-Check Engine (CoachG&Co / VFOX Island Trust)...', tone: 'muted' },
         { text: '> verifying 10-Block Master KB schema ✓   USCO Form SR/PA ✓   10,000 bps invariant ✓', tone: 'muted' },
-        { text: '> mapping across 17 agencies (PROs, MLC, SoundExchange, ACR, Radio, B2B, Church)...', tone: 'amber' },
+        { text: '> mapping across 17 proprietary agencies (PROs, Mechanicals, Digital Radio, ACR, Radio, B2B, Church)...', tone: 'amber' },
         { text: '✓ 17/17 agencies mapped in 412ms — zero black-box metadata gaps detected', tone: 'mint' },
         { text: 'Ready. Run `vfox --splits` to inspect royalty tiers or `launch --artist` / `launch --label`.', tone: 'crimson' },
       ],
@@ -81,12 +81,12 @@ export const InteractiveAuditTerminal: React.FC<Props> = ({ onLaunchArtist, onLa
     } else if (lower.includes('audit')) {
       lines = [
         { text: '> scanning Global Rights Index (42,000,000+ works)...', tone: 'muted' },
-        { text: '  [PROs]     ASCAP · BMI · SESAC ...................... 10/10 GATEKEEPER ✓', tone: 'mint' },
-        { text: '  [MECH]     The MLC · Harry Fox Agency ............... 10/10 GATEKEEPER ✓', tone: 'mint' },
-        { text: '  [DIGITAL]  SoundExchange · Audible Magic · YT · Meta  10/10 GATEKEEPER ✓', tone: 'mint' },
-        { text: '  [CHARTS]   Mediabase · Luminate/BDS · Gracenote · Tunefind  9/10 ✓', tone: 'amber' },
-        { text: '  [B2B/CH]   Mood Media · Soundtrack · Rockbot · CCLI · OneLicense  8/10 ✓', tone: 'amber' },
-        { text: '✓ Single-pass 10-block IMT packet satisfies 17/17 registration portals.', tone: 'white' },
+        { text: '  [PROs]     3 Performance Collectives [Member Portal] ... 10/10 GATEKEEPER ✓', tone: 'mint' },
+        { text: '  [MECH]     Streaming & Print Mechanicals [Member] ...... 10/10 GATEKEEPER ✓', tone: 'mint' },
+        { text: '  [DIGITAL]  4 Digital Radio, ACR & UGC Portals [Member] . 10/10 GATEKEEPER ✓', tone: 'mint' },
+        { text: '  [CHARTS]   4 Radio, Chart & Sync Portals [Member] ......  9/10 COVERAGE ✓', tone: 'amber' },
+        { text: '  [B2B/CH]   5 Commercial Retail & Church Portals [Member]  8/10 EXPANSION ✓', tone: 'amber' },
+        { text: '✓ Exact 17-agency directory & direct mappings unlock inside active membership.', tone: 'white' },
       ];
     } else if (lower.includes('split') || lower.includes('vfox')) {
       lines = [

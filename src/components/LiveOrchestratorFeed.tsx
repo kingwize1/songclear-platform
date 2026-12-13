@@ -9,12 +9,12 @@ interface FeedEntry {
 }
 
 const POOL: FeedEntry[] = [
-  { initials: 'ML', color: '#2EE6A6', textColor: '#04140e', label: 'mlc: mechanical match · US-VFX-26-0412', delta: '+$412' },
-  { initials: 'SX', color: '#F59E0B', textColor: '#140c02', label: 'soundexchange: SRCO + LOD verified', delta: '+$1.2k' },
-  { initials: 'CC', color: '#B8FF4B', textColor: '#0e1702', label: 'ccli: #7138219 church stream cleared', delta: '+$663' },
-  { initials: 'AM', color: '#FF2E5B', textColor: '#ffffff', label: 'audible-magic: 24-bit WAV fingerprinted', delta: '17/17' },
-  { initials: 'YT', color: '#3B6BFF', textColor: '#ffffff', label: 'content-id: UGC claim → Stripe Connect', delta: '+$287' },
-  { initials: 'MM', color: '#2EE6A6', textColor: '#04140e', label: 'mood-media: B2B retail mall rotation', delta: '+$196' },
+  { initials: '04', color: '#2EE6A6', textColor: '#04140e', label: 'mech-pool: streaming match · US-VFX-26-0412', delta: '+$412' },
+  { initials: '05', color: '#F59E0B', textColor: '#140c02', label: 'digital-radio: SRCO + LOD verified', delta: '+$1.2k' },
+  { initials: '16', color: '#B8FF4B', textColor: '#0e1702', label: 'sanctuary: #7138219 church stream cleared', delta: '+$663' },
+  { initials: '06', color: '#FF2E5B', textColor: '#ffffff', label: 'acr-vault: 24-bit WAV fingerprinted', delta: '17/17' },
+  { initials: '07', color: '#3B6BFF', textColor: '#ffffff', label: 'ugc-video: fan claim → Stripe Connect', delta: '+$287' },
+  { initials: '13', color: '#2EE6A6', textColor: '#04140e', label: 'b2b-retail: commercial venue rotation', delta: '+$196' },
   { initials: 'US', color: '#F59E0B', textColor: '#140c02', label: 'usco: Form SR/PA IMT provenance sealed', delta: '10/10' },
 ];
 
