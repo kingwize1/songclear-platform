@@ -1,0 +1,355 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  body {
+    background-color: #08090c;
+    color: #ffffff;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Signature Forge-inspired monumental chromatic headline gradient */
+.text-forge-gradient {
+  background: linear-gradient(180deg, #2ee6a6 0%, #b8ff4b 46%, #ff5e6c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-mint-lime {
+  background: linear-gradient(180deg, #2ee6a6 0%, #b8ff4b 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.font-impact {
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.015em;
+  line-height: 0.9;
+}
+
+/* Subtle dark noise / grid overlay */
+.bg-architect-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Vertical rail scroll text */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ============================================================================
+ * OpenFunnel Enterprise Dark Override — Makes the embedded @openfunnel/engine
+ * blend seamlessly into Song Clear's obsidian + mint + crimson aesthetic.
+ * ============================================================================ */
+.songclear-funnel-host .of-root {
+  --of-primary: #ff2e5b;
+  --of-primary-text: #ffffff;
+  --of-bg: transparent;
+  --of-surface: #11141c;
+  --of-text: #ffffff;
+  --of-muted: #9aa3b2;
+  --of-border: rgba(255, 255, 255, 0.1);
+  --of-radius: 14px;
+  --of-font: 'Inter', system-ui, sans-serif;
+  min-height: 540px !important;
+  background: transparent !important;
+  padding: 0 !important;
+  color: #ffffff;
+}
+
+.songclear-funnel-host.funnel-theme-label .of-root {
+  --of-primary: #2ee6a6;
+  --of-primary-text: #06140f;
+}
+
+.songclear-funnel-host .of-topbar {
+  max-width: 720px;
+  margin: 0 auto 20px;
+  padding: 0 4px;
+}
+
+.songclear-funnel-host .of-progress {
+  background: rgba(255, 255, 255, 0.08);
+  height: 6px;
+  border-radius: 999px;
+}
+
+.songclear-funnel-host .of-progress-fill {
+  background: linear-gradient(90deg, #2ee6a6, #b8ff4b, #ff2e5b);
+  border-radius: 999px;
+}
+
+.songclear-funnel-host .of-back {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+}
+
+.songclear-funnel-host .of-back:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.songclear-funnel-host .of-viewport {
+  max-width: 720px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.songclear-funnel-host .of-step {
+  background: #0f1219;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 20px;
+  padding: 32px 28px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+}
+
+@media (max-width: 640px) {
+  .songclear-funnel-host .of-step {
+    padding: 22px 16px;
+  }
+}
+
+.songclear-funnel-host .of-headline {
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+  text-transform: uppercase;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 0.98;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.songclear-funnel-host .of-subtext {
+  color: #a1a8b3;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  margin-bottom: 22px;
+}
+
+.songclear-funnel-host .of-option {
+  background: #151923;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  transition: all 160ms ease;
+  text-align: left;
+}
+
+.songclear-funnel-host .of-option:hover {
+  border-color: var(--of-primary);
+  background: #1a1f2c;
+  transform: translateY(-1px);
+}
+
+.songclear-funnel-host .of-option.is-selected,
+.songclear-funnel-host .of-option[aria-checked='true'] {
+  border-color: var(--of-primary);
+  background: rgba(255, 46, 91, 0.12);
+  box-shadow: 0 0 0 1px var(--of-primary);
+}
+
+.songclear-funnel-host.funnel-theme-label .of-option.is-selected,
+.songclear-funnel-host.funnel-theme-label .of-option[aria-checked='true'] {
+  background: rgba(46, 230, 166, 0.12);
+}
+
+.songclear-funnel-host .of-option-label {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.songclear-funnel-host .of-option-sub {
+  color: #9aa3b2;
+  font-size: 0.83rem;
+  margin-top: 3px;
+}
+
+.songclear-funnel-host .of-option-badge {
+  background: #ff2e5b;
+  color: #ffffff;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 999px;
+}
+
+.songclear-funnel-host.funnel-theme-label .of-option-badge {
+  background: #2ee6a6;
+  color: #06140f;
+}
+
+.songclear-funnel-host .of-field {
+  margin-bottom: 14px;
+}
+
+.songclear-funnel-host .of-field-label {
+  color: #d4dae3;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 6px;
+}
+
+.songclear-funnel-host .of-input {
+  background: #0a0c11;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  font-size: 0.92rem;
+  width: 100%;
+}
+
+.songclear-funnel-host .of-input::placeholder {
+  color: #7c879c;
+}
+
+/* Custom sleek dark scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #08090c;
+}
+::-webkit-scrollbar-thumb {
+  background: #232a38;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #354055;
+}
+
+.songclear-funnel-host .of-input:focus {
+  outline: none;
+  border-color: var(--of-primary);
+  box-shadow: 0 0 0 3px rgba(255, 46, 91, 0.18);
+}
+
+.songclear-funnel-host.funnel-theme-label .of-input:focus {
+  box-shadow: 0 0 0 3px rgba(46, 230, 166, 0.18);
+}
+
+.songclear-funnel-host select.of-input option {
+  background: #10131a;
+  color: #ffffff;
+}
+
+.songclear-funnel-host .of-cta {
+  background: var(--of-primary);
+  color: var(--of-primary-text);
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 14px 26px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 8px 28px rgba(255, 46, 91, 0.32);
+  transition: transform 140ms ease, filter 140ms ease;
+}
+
+.songclear-funnel-host.funnel-theme-label .of-cta {
+  box-shadow: 0 8px 28px rgba(46, 230, 166, 0.28);
+}
+
+.songclear-funnel-host .of-cta:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.08);
+}
+
+.songclear-funnel-host .of-consent {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 12px 14px;
+  color: #a1a8b3;
+  font-size: 0.78rem;
+  line-height: 1.5;
+  margin-top: 8px;
+}
+
+.songclear-funnel-host .of-block-list,
+.songclear-funnel-host .of-block-features,
+.songclear-funnel-host .of-block-stats,
+.songclear-funnel-host .of-block-compare {
+  margin-bottom: 16px;
+}
+
+.songclear-funnel-host .of-block-text {
+  color: #cbd2dd;
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+.songclear-funnel-host .of-block-list li {
+  color: #dde3ec;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.songclear-funnel-host .of-loader-track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.songclear-funnel-host .of-loader-fill {
+  background: linear-gradient(90deg, #2ee6a6, #b8ff4b, #ff2e5b);
+}
+
+.songclear-funnel-host .of-loader-item {
+  color: #cbd2dd;
+}
+
+.songclear-funnel-host .of-loader-item.is-done {
+  color: #2ee6a6;
+}
+
+.songclear-funnel-host .of-branding-footer {
+  margin-top: 16px;
+  opacity: 0.55;
+  font-size: 0.72rem;
+  font-family: 'JetBrains Mono', monospace;
+}
